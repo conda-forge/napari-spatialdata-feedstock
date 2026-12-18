@@ -1,5 +1,5 @@
 {% set name = "napari-spatialdata" %}
-{% set version = "0.7.1" %}
+{% set version = "0.7.5" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: d1074300a436d5248d94f5a78b0868aed7ab4a04e813c72a833c74c54d41735d
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 57c80e1b33eb55fd809c72151fed1b8ad34c6894c9cc1935c0ee5c69bbaf0df5
 
 build:
   noarch: python
