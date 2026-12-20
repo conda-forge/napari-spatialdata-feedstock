@@ -4,6 +4,6 @@ github:
 conda_forge_output_validation: true
 bot:
   automerge: false
-  inspection: update-grayskull
+  inspection: update
 conda_build:
   pkg_format: '2'
